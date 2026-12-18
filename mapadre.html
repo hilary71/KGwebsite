@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<!-- META ============================================= -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="keywords" content="" />
+	<meta name="author" content="" />
+	<meta name="robots" content="" />
+	
+	<!-- DESCRIPTION -->
+	<meta name="description" content="EduChamp : Education HTML Template" />
+	
+	<!-- OG -->
+	<meta property="og:title" content="EduChamp : Education HTML Template" />
+	<meta property="og:description" content="EduChamp : Education HTML Template" />
+	<meta property="og:image" content="" />
+	<meta name="format-detection" content="telephone=no">
+	
+	<!-- FAVICONS ICON ============================================= -->
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+	
+	<!-- PAGE TITLE HERE ============================================= -->
+	<title>mapadreorodha </title>
+	
+	<!-- MOBILE SPECIFIC ============================================= -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<!--[if lt IE 9]>
+	<script src="assets/js/html5shiv.min.js"></script>
+	<script src="assets/js/respond.min.js"></script>
+	<![endif]-->
+	
+	<!-- All PLUGINS CSS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+	
+	<!-- TYPOGRAPHY ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+	
+	<!-- SHORTCODES ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+	
+	<!-- STYLESHEETS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+	
+</head>
+
+<body>
+    <div id="header-include"></div>
+    <!-- header END ==== -->
+    <!-- Content -->
+  <!-- CONTENT -->
+<div class="page-content bg-gray">
+
+<!-- Banner -->
+<div class="page-banner ovbl-dark" style="background-image:url(picha/mapadre/mapadre.JPG);">
+    <div class="container">
+        <div class="page-banner-entry text-white">
+             <br> <br> <br>
+            <h1>MAPADRI</h1>
+            <h5>List of Priests </h5>
+        </div>
+    </div>
+</div>
+
+<br><br>
+
+<div class="container">
+
+<!-- COUNT -->
+<h5 id="countBox"></h5>
+
+<!-- SEARCH + SORT --><!-- SEARCH + FILTER -->
+<div class="row mb-3">
+    <div class="col-md-4">
+        <input type="text" id="searchInput" class="form-control" placeholder="Search priest...">
+    </div>
+
+    <div class="col-md-4">
+        <select id="sortSelect" class="form-control">
+            <option value="">Sort By</option>
+            <option value="name">Name (A-Z)</option>
+            <option value="date">Ordination Date</option>
+        </select>
+    </div>
+
+    <div class="col-md-4">
+        <select id="filterSelect" class="form-control">
+            <option value="all">All</option>
+            <option value="diocesan">Diocesan</option>
+            <option value="religious">Religious</option>
+            <option value="dead">Dead</option>
+        </select>
+    </div>
+</div>
+
+<div id="priestsContainer" class="row"></div> 
+<br><hr>
+   
+ <div class="container text-center">
+	<a href="vocation.html" class="btn m-r5">Preview</a>
+	<a href="index.html" class="btn outline black">Back To Home</a>
+</div>
+</div>
+<div class="container text-center"><hr>@mapadre Kigoma</div>
+
+<script>
+
+// LOAD DATA
+let priests = JSON.parse(localStorage.getItem("priests")) || [];
+
+// DEFAULT DATA (ongeza status)
+if(priests.length === 0){
+    priests = [
+{name:"Fr. Fr. Gerald Chiha", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Herman Katabazi", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Fidelis Nyundo", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Gilbert Buhanza", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. James Kwezi", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Nobert Kitambwa", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Laurent Barazeduka", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Alex Sunzu", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Paul Kibada", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Leonard Yaga", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Damas Kabika", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Ezekiel Buthoke", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Raymond Saba", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Vedastus Nyamurundwa", date:"xxxxx", status:"dead"},
+{name:"Fr. Fr. Liberatus Nyamuguma", date:"xxxxx", status:"dead"},
+{name:"Rt. Rev. Joseph R. Mlola", date:"12.07.1997", status:"diocesan"},
+{name:"Fr. Matheo Ntamaboko", date:"29.06.1975", status:"diocesan"},
+{name:"Fr. Tryphone Ndibarema", date:"20.06.1976", status:"diocesan"},
+{name:"Fr. Audax Byabato", date:"06.06.1982", status:"diocesan"},
+{name:"Fr. Silvanus Kayanda", date:"16.12.1984", status:"diocesan"},
+{name:"Fr. Castus Rwegoshora", date:"01.09.1985", status:"diocesan"},
+{name:"Fr. Anacletus Ngeza", date:"29.06.1986", status:"diocesan"},
+{name:"Fr. Juliano Simon Rubandanya", date:"25.06.1989", status:"diocesan"},
+{name:"Fr. John Mbivilila", date:"27.06.1991", status:"diocesan"},
+{name:"Fr. Alex Busigaye", date:"27.06.1991", status:"diocesan"},
+{name:"Fr. Andrea Kelamiye", date:"24.06.1992", status:"diocesan"},
+{name:"Fr. Segres Timpa", date:"XX.XX.XXXX", status:"Fidei Donum"},
+{name:"Fr. Venance Ndalichako", date:"24.06.1992", status:"diocesan"},
+{name:"Fr. Sebastian Nzabhayanga", date:"27.06.1993", status:"diocesan"},
+{name:"Fr. Gaspar Balikumtwe", date:"04.07.1993", status:"diocesan"},
+{name:"Fr. Lucas Christopher Mashanya", date:"29.06.1994", status:"diocesan"},
+{name:"Fr. Philip Ntulama", date:"09.06.1995", status:"diocesan"},
+{name:"Fr. Raswai", date:"xx.xx.xxxx", status:"religious"},
+{name:"Fr. Emmanuel Maharage", date:"x.x.xxxx", status:"religious"},
+{name:"Fr. Ndengaso", date:"xx.xx.xxxx", status:"religious"},
+{name:"Fr. Baby", date:"xx.xx.xxxx", status:"religious"},
+{name:"Fr. 	Nyonkuru", date:"xx.xx.xxxx", status:"religious"},
+{name:"Fr. Charles Rufyiriza", date:"02.07.1996", status:"diocesan"},
+{name:"Fr. Cleophas Nyaruchali", date:"10.01.1997", status:"diocesan"},
+{name:"Fr. Thomas Muti", date:"02.07.1997", status:"diocesan"},
+{name:"Fr. Ferdinand Barugize", date:"02.07.1997", status:"diocesan"},
+{name:"Fr. John Dabari", date:"02.07.1997", status:"diocesan"},
+{name:"Fr. Emil Bwanduruko", date:"02.07.1997", status:"diocesan"},
+{name:"Fr. Gerald Bahezwa", date:"02.07.1997", status:"diocesan"},
+{name:"Fr. Gratian F.X Madugu", date:"07.07.1998", status:"diocesan"},
+{name:"Fr. Arnold Ntulama", date:"31.08.2000", status:"diocesan"},
+{name:"Fr. Eliazar Mamilo", date:"05.07.2001", status:"diocesan"},
+{name:"Fr. Sabas Banshirahe", date:"05.07.2001", status:"diocesan"},
+{name:"Fr. Themistocles Mutagahywa", date:"07.07.2002", status:"diocesan"},
+{name:"Fr. Charles Ndabhilabe", date:"07.07.2002", status:"dead"},
+{name:"Fr. Esperius Hamenyande", date:"07.07.2002", status:"diocesan"},
+{name:"Fr. Josephat Misigaro", date:"13.07.2003", status:"diocesan"},
+{name:"Fr. Anthony Joachim Kizanye", date:"13.07.2003", status:"dead"},
+{name:"Fr. Patrick Mahinja", date:"13.07.2003", status:"diocesan"},
+{name:"Fr. Aristacus Barazeduka", date:"08.07.2004", status:"diocesan"},
+{name:"Fr. Deusdedit Rubamba", date:"08.07.2004", status:"diocesan"},
+{name:"Fr. Fidelis Bwoya", date:"08.07.2004", status:"diocesan"},
+{name:"Fr. Yohane Hebeye", date:"08.07.2004", status:"diocesan"},
+{name:"Fr. Raphael Pipi", date:"08.07.2004", status:"diocesan"},
+{name:"Fr. Chrispin Sindabhakila", date:"29.07.2005", status:"diocesan"},
+{name:"Fr. Benjamin Kalokaza", date:"06.07.2006", status:"diocesan"},
+{name:"Fr. Engelbert Nyandwi", date:"06.07.2006", status:"diocesan"},
+{name:"Fr. Tobias Ndabhatinya", date:"06.07.2006", status:"diocesan"},
+{name:"Fr. Simon Madata", date:"19.07.2007", status:"diocesan"},
+{name:"Fr. Kilian Tereba", date:"27.07.2008", status:"diocesan"},
+{name:"Fr. Filbert Chulla", date:"20.07.2008", status:"diocesan"},
+{name:"Fr. Gaudius Toyi", date:"24.01.2010", status:"diocesan"},
+{name:"Fr. Joseph Jamhuri", date:"24.01.2010", status:"diocesan"},
+{name:"Fr. Evarist Guzuye", date:"18.08.2013", status:"diocesan"},
+{name:"Fr. Baraka Ruvakule", date:"01.11.2015", status:"diocesan"},
+{name:"Fr. Simon Liberio", date:"01.11.2015", status:"diocesan"},
+{name:"Fr. Celestine Mahurege", date:"16.08.2016", status:"diocesan"},
+{name:"Fr. Felix Luboya", date:"16.08.2016", status:"diocesan"},
+{name:"Fr. Liberatus Ntanturo", date:"05.07.2018", status:"diocesan"},
+{name:"Fr. John Kachinde", date:"05.07.2018", status:"diocesan"},
+{name:"Fr. Albert Lutumula", date:"05.07.2018", status:"diocesan"},
+{name:"Fr. Michael Munanagaye", date:"05.07.2018", status:"diocesan"},
+{name:"Fr. John Bpatist,MA", date:"xx.xx.2018", status:"religious"},
+{name:"Fr. Joseph Hulilo", date:"15.08.2019", status:"diocesan"},
+{name:"Fr. Solomon Tuhoye", date:"15.08.2019", status:"diocesan"},
+{name:"Fr. Ladslaus Milagiro", date:"06.08.2020", status:"diocesan"},
+{name:"Fr. Frank Gilagiza", date:"06.08.2020", status:"diocesan"},
+{name:"Fr. Sixbert Kabwaganya", date:"06.08.2020", status:"diocesan"},
+{name:"Fr. Peter Wangwe", date:"06.08.2020", status:"diocesan"},
+{name:"Fr. Chrisantus Nyamitwe", date:"22.07.2021", status:"diocesan"},
+{name:"Fr. Kizito Mayoya", date:"22.07.2021", status:"diocesan"},
+{name:"Fr. Innocent Nzaro", date:"22.07.2021", status:"diocesan"},
+{name:"Fr. Pius Siyonkiri", date:"22.07.2021", status:"diocesan"},
+{name:"Fr. Achiles Charukula", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Bernard Vyokuta", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Christopher Kitandala", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Eusebius Ntibinona", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Joseph Wassira", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Noel Nicolaus", date:"28.07.2022", status:"diocesan"},
+{name:"Fr. Alsen Cosmas", date:"27.07.2023", status:"diocesan"},
+{name:"Fr. Dionise Myigezo", date:"27.07.2023", status:"diocesan"},
+{name:"Fr. George Muhanuka", date:"27.07.2023", status:"diocesan"},
+{name:"Fr. Robert Hilary", date:"27.07.2023", status:"diocesan"},
+{name:"Fr. Xavery Binyoga", date:"27.07.2023", status:"diocesan"},
+{name:"Fr. Flavian Lutakangwa", date:"18.07.2024", status:"diocesan"},
+{name:"Fr. Petro Kabage", date:"18.07.2024", status:"diocesan"},
+{name:"Fr. Gabriel Mayoya", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. Raphael Bugege", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. Emmanuel Kasogota", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. Emmanuel Germanus", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. JohnBosco Magambo", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. Edbert Kishumbu", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. Ezekiel Mugara", date:"10.07.2025", status:"diocesan"},
+{name:"Fr. James philipo kabavako", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Adelbert salvatory misigaro", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Castory evaristo kitwe", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Erick nicholaus ntahondi", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Dismas James Mfatiye", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Cosmas Thomas Matete", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Medard James Mugala", date:"02.07.2026", status:"diocesan"},
+{name:"Fr. Paul Gobanya", date:"02.07.2026", status:"diocesan"}
+]
+
+    localStorage.setItem("priests", JSON.stringify(priests));
+}
+
+// COUNT FUNCTION
+function getCounts(data){
+    let diocesan = data.filter(p=>p.status==="diocesan").length;
+    let religious = data.filter(p=>p.status==="religious").length;
+    let dead = data.filter(p=>p.status==="dead").length;
+    let active = diocesan + religious;
+
+    return {diocesan, religious, dead, active};
+}
+
+// RENDER
+function render(data){
+    const container = document.getElementById("priestsContainer");
+    container.innerHTML = "";
+
+    let counts = getCounts(data);
+
+    document.getElementById("countBox").innerHTML =
+        `Total: ${data.length} | Active: ${counts.active} | Diocesan: ${counts.diocesan} | Religious: ${counts.religious} | Dead: ${counts.dead}`;
+
+    let fragment = document.createDocumentFragment();
+
+    data.forEach(p=>{
+        let col = document.createElement("div");
+        col.className = "col-xl-2 col-lg-3 col-md-4 col-sm-6 mb-3";
+
+        col.innerHTML = `
+            <div class="cours-bx text-center" onclick="openModal('${p.name}','${p.date}')">
+                <img src="picha/mapadre/${p.name}.jpg"
+                     onerror="this.src='picha/mapadre/default.jpg'">
+                <h6>${p.name}</h6>
+                <span>${p.date}</span><br>
+                <small class="${p.status}">${p.status}</small>
+            </div>
+        `;
+
+        fragment.appendChild(col);
+    });
+
+    container.appendChild(fragment);
+}
+
+render(priests);
+
+// SEARCH
+document.getElementById("searchInput").onkeyup = function(){
+    let val = this.value.toLowerCase();
+    let filtered = priests.filter(p=>p.name.toLowerCase().includes(val));
+    render(filtered);
+};
+
+// SORT
+document.getElementById("sortSelect").onchange = function(){
+    let sorted = [...priests];
+
+    if(this.value==="name"){
+        sorted.sort((a,b)=>a.name.localeCompare(b.name));
+    }
+
+    if(this.value==="date"){
+        sorted.sort((a,b)=> 
+            new Date(a.date.split('.').reverse().join('-')) -
+            new Date(b.date.split('.').reverse().join('-'))
+        );
+    }
+
+    render(sorted);
+};
+
+// FILTER
+document.getElementById("filterSelect").onchange = function(){
+    let val = this.value;
+
+    if(val==="all"){
+        render(priests);
+    } else {
+        let filtered = priests.filter(p=>p.status===val);
+        render(filtered);
+    }
+};
+
+
+
+// MODAL
+function openModal(name,date){
+    document.getElementById("modal").style.display="block";
+    modalName.innerText=name;
+    modalDate.innerText="Ordination: "+date;
+    modalImg.src="picha/mapadre/"+name+".jpg";
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display="none";
+}
+
+</script>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/include.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

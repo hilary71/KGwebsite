@@ -1,0 +1,219 @@
+/* ============================================================
+   DONATION PAGE STYLES - Catholic Diocese of Kigoma
+   ============================================================ */
+
+/* Donate button in top bar */
+.top-bar .btn-donate {
+	padding: 3px 14px;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 1px;
+	border-radius: 30px;
+	margin-left: 12px;
+	text-transform: uppercase;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.top-bar .btn-donate i {
+	margin-right: 5px;
+	animation: donate-heartbeat 1.4s ease-in-out infinite;
+}
+@keyframes donate-heartbeat {
+	0%, 100% { transform: scale(1); }
+	50% { transform: scale(1.25); }
+}
+
+/* Method chooser cards */
+.donate-method-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin-bottom: 30px;
+}
+.donate-method {
+	flex: 1 1 220px;
+	background: #f5f7fa;
+	border: 2px solid transparent;
+	border-radius: 10px;
+	padding: 25px 15px;
+	text-align: center;
+	cursor: pointer;
+	transition: all 0.25s ease-in-out;
+	position: relative;
+	user-select: none;
+}
+.donate-method:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.donate-method.active {
+	border-color: #d9534f;
+	background: #fff5f4;
+	box-shadow: 0 8px 20px rgba(217, 83, 79, 0.15);
+}
+.donate-method.active:after {
+	content: "\f00c";
+	font-family: FontAwesome;
+	position: absolute;
+	top: 10px;
+	right: 12px;
+	color: #fff;
+	background: #d9534f;
+	width: 24px;
+	height: 24px;
+	line-height: 24px;
+	border-radius: 50%;
+	font-size: 12px;
+}
+.donate-method-icon {
+	width: 70px;
+	height: 70px;
+	margin: 0 auto 12px;
+	background: #d9534f;
+	color: #fff;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 30px;
+}
+.donate-method h4 {
+	margin: 0 0 5px;
+	font-size: 18px;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+.donate-method p {
+	margin: 0;
+	font-size: 13px;
+	color: #666;
+}
+
+/* Panels */
+.donate-panel {
+	display: none;
+}
+.donate-panel.active {
+	display: block;
+	animation: donate-fadein 0.35s ease-in-out;
+}
+@keyframes donate-fadein {
+	from { opacity: 0; transform: translateY(8px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+/* Amount quick-pick buttons */
+.donate-amounts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 10px;
+}
+.btn-amount {
+	background: #fff;
+	border: 1px solid #ccc;
+	border-radius: 30px;
+	padding: 6px 18px;
+	cursor: pointer;
+	font-weight: 600;
+	transition: all 0.2s ease-in-out;
+}
+.btn-amount:hover,
+.btn-amount.active {
+	background: #d9534f;
+	border-color: #d9534f;
+	color: #fff;
+}
+
+/* Bank details box */
+.bank-details-box {
+	background: #f5f7fa;
+	border-left: 4px solid #d9534f;
+	border-radius: 6px;
+	padding: 20px;
+	margin-bottom: 25px;
+}
+.bank-details-box h5 {
+	font-weight: 700;
+	margin-bottom: 15px;
+	text-transform: uppercase;
+	font-size: 15px;
+}
+.bank-details-box table {
+	width: 100%;
+	font-size: 14px;
+}
+.bank-details-box td {
+	padding: 5px 0;
+}
+.bank-details-box td:first-child {
+	font-weight: 600;
+	width: 45%;
+	color: #555;
+}
+
+/* Mobile money info box */
+.mobile-info-box {
+	background: #fff8e6;
+	border-left: 4px solid #f0ad4e;
+	border-radius: 6px;
+	padding: 15px 20px;
+	margin-bottom: 25px;
+	font-size: 14px;
+}
+.mobile-info-box ul {
+	margin: 8px 0 0;
+	padding-left: 18px;
+}
+.mobile-info-box li {
+	margin-bottom: 4px;
+}
+
+/* Confirmation result box */
+.donate-result {
+	display: none;
+	background: #eaf7ea;
+	border: 1px solid #b7dfb7;
+	border-radius: 10px;
+	padding: 25px;
+	margin-top: 25px;
+}
+.donate-result.show {
+	display: block;
+	animation: donate-fadein 0.35s ease-in-out;
+}
+.donate-result h4 {
+	color: #2e7d32;
+	font-weight: 700;
+}
+.donate-result .summary-table {
+	width: 100%;
+	background: #fff;
+	border-radius: 6px;
+	font-size: 14px;
+	margin: 15px 0;
+}
+.donate-result .summary-table td {
+	padding: 8px 12px;
+	border-bottom: 1px solid #eee;
+}
+.donate-result .summary-table td:first-child {
+	font-weight: 600;
+	width: 40%;
+	color: #555;
+}
+
+/* Section heading accent */
+.donate-heading span {
+	color: #d9534f;
+}
+
+@media (max-width: 767px) {
+	.donate-method-row {
+		flex-direction: column;
+	}
+	.top-bar .btn-donate {
+		padding: 2px 10px;
+		font-size: 11px;
+		margin-left: 6px;
+	}
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Priest</title>
+<link rel="stylesheet" href="assets/css/assets.css">
+</head>
+
+<body class="p-4">
+
+<div id="header-include"></div>
+
+<h3>Add New Priest</h3>
+
+<form id="priestForm">
+<input type="text" id="name" class="form-control mb-2" placeholder="Full Name" required>
+
+<input type="text" id="date" class="form-control mb-2" placeholder="Ordination Date (dd.mm.yyyy)" required>
+
+<select id="status" class="form-control mb-2">
+<option value="diocesan">Diocesan</option>
+<option value="religious">Religious</option>
+<option value="dead">Dead</option>
+</select>
+
+<button class="btn btn-primary">Save</button>
+</form>
+
+<hr>
+
+<h5>Saved Priests</h5>
+<ul id="list"></ul>
+
+<script>
+let priests = JSON.parse(localStorage.getItem("priests")) || [];
+
+function save(){
+    localStorage.setItem("priests", JSON.stringify(priests));
+}
+
+function render(){
+    let list = document.getElementById("list");
+    list.innerHTML = "";
+
+    priests.forEach(p=>{
+        list.innerHTML += `<li>${p.name} (${p.status})</li>`;
+    });
+}
+
+document.getElementById("priestForm").onsubmit = (e)=>{
+    e.preventDefault();
+
+    let newP = {
+        name: name.value,
+        date: date.value,
+        status: status.value
+    };
+
+    priests.push(newP);
+    save();
+    render();
+
+    e.target.reset();
+};
+
+render();
+</script>
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/include.js"></script>
+
+</body>
+</html>

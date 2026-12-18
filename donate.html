@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<!-- META ============================================= -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="keywords" content="Donate, Kigoma Diocese, Mobile Money, Bank" />
+	<meta name="author" content="" />
+	<meta name="robots" content="" />
+
+	<!-- DESCRIPTION -->
+	<meta name="description" content="Support the mission of the Catholic Diocese of Kigoma - Donate via Mobile Money or Bank Transfer." />
+
+	<!-- FAVICONS ICON ============================================= -->
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+
+	<!-- PAGE TITLE HERE ============================================= -->
+	<title>Donate | Catholic Diocese of Kigoma</title>
+
+	<!-- MOBILE SPECIFIC ============================================= -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!--[if lt IE 9]>
+	<script src="assets/js/html5shiv.min.js"></script>
+	<script src="assets/js/respond.min.js"></script>
+	<![endif]-->
+
+	<!-- All PLUGINS CSS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+
+	<!-- TYPOGRAPHY ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+
+	<!-- SHORTCODES ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+
+	<!-- STYLESHEETS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/donate.css">
+
+</head>
+<body id="bg">
+<div class="page-wraper">
+<div id="loading-icon-bx"></div>
+        <div id="header-include"></div>
+    <!-- Content -->
+    <div class="page-content bg-white">
+        <!-- inner page banner -->
+        <div class="page-banner ovbl-dark" style="background-image:url(picha/cathe1.jpg);">
+            <div class="container">
+                <div class="page-banner-entry">
+                    <h1 class="text-white">Support Our Mission</h1>
+				 </div>
+            </div>
+        </div>
+		<!-- Breadcrumb row -->
+		<div class="breadcrumb-row">
+			<div class="container">
+				<ul class="list-inline">
+					<li><a href="index.html">Home</a></li>
+					<li>Donate</li>
+				</ul>
+			</div>
+		</div>
+		<!-- Breadcrumb row END -->
+
+        <div class="content-block">
+            <div class="section-area section-sp2">
+                <div class="container">
+					<div class="row">
+						<div class="col-md-12 heading-bx text-center donate-heading">
+							<h2 class="title-head text-uppercase m-b0">Changia Utume wa Jimbo <br/> <span>Support the Diocesian Mission</span></h2>
+							<p>Your generous gift helps us serve communities across the Diocese of Kigoma through pastoral care, education, health services and charity.
+							   Choose how you would like to give below.</p>
+						</div>
+					</div>
+
+					<form id="donate-form" class="donate-form-bx">
+						<!-- STEP 1: CHOOSE METHOD -->
+						<h4 class="m-b20"><i class="fa fa-hand-o-right text-primary"></i> Step 1: Choose Your Payment Method / Chagua Njia ya Malipo</h4>
+						<div class="donate-method-row">
+							<div class="donate-method active" data-method="mobile">
+								<div class="donate-method-icon"><i class="fa fa-mobile"></i></div>
+								<h4>Mobile Money</h4>
+								<p>M-Pesa, Airtel Money, Tigo Pesa &amp; HaloPesa</p>
+							</div>
+							<div class="donate-method" data-method="bank">
+								<div class="donate-method-icon"><i class="fa fa-university"></i></div>
+								<h4>Bank Transfer</h4>
+								<p>Pay directly from your bank account</p>
+							</div>
+						</div>
+
+						<input type="hidden" name="method" id="payment-method" value="Mobile Money">
+
+						<!-- MOBILE MONEY PANEL -->
+						<div class="donate-panel active" id="panel-mobile">
+							<div class="mobile-info-box">
+								<strong><i class="fa fa-info-circle"></i> How it works:</strong>
+								<ul>
+									<li>Fill in your details below and choose your mobile network.</li>
+									<li>You will receive payment instructions, or dial the USSD code of your network and use our VODACOM LIPA number <strong>58112027</strong> as the recipient.</li>
+									<li>Send the confirmation message/reference to us via WhatsApp or Email after paying.</li>
+								</ul>
+							</div>
+							<div class="row placeani">
+								<div class="col-lg-6">
+									<div class="form-group">
+										<div class="input-group">
+											<label>Mobile Network</label>
+											<select name="network" id="mobile-network" class="form-control" required>
+												<option value="">-- Select Network --</option>
+												<option value="Vodacom M-Pesa">Vodacom M-Pesa</option>
+												<option value="Airtel Money">Airtel Money</option>
+												<option value="Tigo Pesa">Tigo Pesa (Mixx by Yas)</option>
+												<option value="HaloPesa">HaloPesa</option>
+											</select>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-6">
+									<div class="form-group">
+										<div class="input-group">
+											<label>Your Mobile Number</label>
+											<input name="payer_phone" id="payer-phone" type="tel" class="form-control" placeholder="e.g. 0746 268 684" required>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- BANK TRANSFER PANEL -->
+						<div class="donate-panel" id="panel-bank">
+							<div class="bank-details-box">
+								<h5><i class="fa fa-university"></i> Official Diocese Bank Accounts</h5>
+								<table>
+									<tr>
+										<td>Bank</td>
+										<td>CRDB Bank PLC - Kigoma Branch</td>
+									</tr>
+									<tr>
+										<td>Account Name</td>
+										<td>Catholic Diocese of Kigoma</td>
+									</tr>
+									<tr>
+										<td>Account Number</td>
+										<td>0150XXXXXX (update with official account)</td>
+									</tr>
+									<tr>
+										<td>SWIFT Code</td>
+										<td>CORUTZTZ</td>
+									</tr>
+									<tr>
+										<td>Bank</td>
+										<td>NMB Bank PLC - Kigoma Branch</td>
+									</tr>
+									<tr>
+										<td>Account Name</td>
+										<td>Catholic Diocese of Kigoma</td>
+									</tr>
+									<tr>
+										<td>Account Number</td>
+										<td>2XXXXXXX (update with official account)</td>
+									</tr>
+								</table>
+							</div>
+							<div class="row placeani">
+								<div class="col-lg-6">
+									<div class="form-group">
+										<div class="input-group">
+											<label>Your Bank</label>
+											<input name="payer_bank" id="payer-bank" type="text" class="form-control" placeholder="Name of your bank">
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-6">
+									<div class="form-group">
+										<div class="input-group">
+											<label>Deposit Slip / Reference No.</label>
+											<input name="bank_reference" id="bank-reference" type="text" class="form-control" placeholder="e.g. TRN123456">
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- STEP 2: DONOR DETAILS -->
+						<h4 class="m-t30 m-b20"><i class="fa fa-hand-o-right text-primary"></i> Step 2: Your Details / Maelezo Yako</h4>
+						<div class="row placeani">
+							<div class="col-lg-6">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Full Name *</label>
+										<input name="full_name" id="full-name" type="text" class="form-control" required>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Phone Number *</label>
+										<input name="phone" id="phone" type="tel" class="form-control" required>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Email Address</label>
+										<input name="email" id="email" type="email" class="form-control">
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Purpose of Donation *</label>
+										<select name="purpose" id="purpose" class="form-control" required>
+											<option value="General Mission">General Mission - Misheni kwa Ujumla</option>
+											<option value="Pastoral Department">Pastoral Department</option>
+											<option value="Education">Education - Elimu</option>
+											<option value="Health">Health - Afya</option>
+											<option value="Caritas / Charity">Caritas / Charity</option>
+											<option value="Vocation">Vocation (Seminary Support)</option>
+											<option value="Church Construction">Church Construction</option>
+										</select>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-12">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Amount (TZS) *</label>
+										<input name="amount" id="amount" type="number" min="500" step="500" class="form-control" placeholder="e.g. 50,000" required>
+									</div>
+									<div class="donate-amounts">
+										<button type="button" class="btn-amount" data-amount="10000">10,000</button>
+										<button type="button" class="btn-amount" data-amount="20000">20,000</button>
+										<button type="button" class="btn-amount" data-amount="50000">50,000</button>
+										<button type="button" class="btn-amount" data-amount="100000">100,000</button>
+										<button type="button" class="btn-amount" data-amount="500000">500,000</button>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-12">
+								<div class="form-group">
+									<div class="input-group">
+										<label>Message / Prayer Intention (Optional)</label>
+										<textarea name="message" id="message" rows="3" class="form-control"></textarea>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<button type="submit" class="btn btn-danger radius-xl btn-lg"><i class="fa fa-heart"></i> Complete Donation</button>
+					</form>
+
+					<!-- CONFIRMATION RESULT -->
+					<div class="donate-result" id="donate-result">
+						<h4><i class="fa fa-check-circle"></i> Asante Sana! Thank you for your generosity!</h4>
+						<p>Please review your donation pledge below, then send it to us so we can confirm receipt of your gift.</p>
+						<table class="summary-table" id="summary-table"></table>
+						<a href="#" id="send-whatsapp" target="_blank" class="btn btn-success radius-xl m-r10"><i class="fa fa-whatsapp"></i> Send via WhatsApp</a>
+						<a href="#" id="send-email" class="btn btn-primary radius-xl m-r10"><i class="fa fa-envelope-o"></i> Send via Email</a>
+						<button type="button" class="btn btn-secondary radius-xl" onclick="window.print()"><i class="fa fa-print"></i> Print Receipt</button>
+					</div>
+
+				</div>
+            </div>
+        </div>
+    </div>
+    <!-- Content END-->
+	<!-- Footer ==== -->
+        <div id="footer-include"></div>
+<!-- External JavaScripts -->
+<script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/include.js"></script>
+<script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+<script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="assets/vendors/bootstrap-touchspin/jquery.bootstrap-touchspin.js"></script>
+<script src="assets/vendors/magnific-popup/magnific-popup.js"></script>
+<script src="assets/vendors/counter/waypoints-min.js"></script>
+<script src="assets/vendors/counter/counterup.min.js"></script>
+<script src="assets/vendors/imagesloaded/imagesloaded.js"></script>
+<script src="assets/vendors/masonry/masonry.js"></script>
+<script src="assets/vendors/masonry/filter.js"></script>
+<script src="assets/vendors/owl-carousel/owl.carousel.js"></script>
+<script src="assets/js/functions.js"></script>
+<script src="assets/js/donate.js"></script>
+<script src='assets/vendors/switcher/switcher.js'></script>
+</body>
+
+</html>

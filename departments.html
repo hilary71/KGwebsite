@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Departments - Catholic Diocese of Kigoma</title>
+
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+
+	<link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+
+	<style>
+		.dept-grid {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 24px;
+			padding: 40px 0 60px;
+		}
+		.dept-card {
+			background: #fff;
+			border-radius: 8px;
+			overflow: hidden;
+			box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+			transition: transform 0.25s ease, box-shadow 0.25s ease;
+			text-decoration: none;
+			color: inherit;
+			display: flex;
+			flex-direction: column;
+		}
+		.dept-card:hover {
+			transform: translateY(-4px);
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+			text-decoration: none;
+			color: inherit;
+		}
+		.dept-card-img {
+			width: 100%;
+			height: 200px;
+			object-fit: cover;
+			display: block;
+		}
+		.dept-card-body {
+			padding: 20px;
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+		}
+		.dept-card-body h5 {
+			font-size: 17px;
+			font-weight: 600;
+			color: #222;
+			margin: 0 0 8px;
+			text-transform: uppercase;
+			letter-spacing: 0.3px;
+		}
+		.dept-card-body p {
+			font-size: 14px;
+			color: #666;
+			line-height: 1.6;
+			margin: 0 0 16px;
+			flex: 1;
+		}
+		.dept-card-link {
+			font-size: 13px;
+			font-weight: 600;
+			color: #4c1864;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+		}
+		.dept-card-link i {
+			font-size: 11px;
+			transition: transform 0.2s ease;
+		}
+		.dept-card:hover .dept-card-link i {
+			transform: translateX(3px);
+		}
+		.dept-intro {
+			text-align: center;
+			max-width: 700px;
+			margin: 0 auto;
+			padding-top: 10px;
+		}
+		.dept-intro p {
+			color: #777;
+			font-size: 15px;
+			line-height: 1.7;
+		}
+		@media (max-width: 991px) {
+			.dept-grid {
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+		@media (max-width: 576px) {
+			.dept-grid {
+				grid-template-columns: 1fr;
+				gap: 16px;
+				padding: 20px 0 40px;
+			}
+			.dept-card-img {
+				height: 180px;
+			}
+		}
+	</style>
+</head>
+
+<body id="bg">
+<div class="page-wraper">
+	<div id="loading-icon-bx"></div>
+	<div id="header-include"></div>
+
+	<!-- Page Banner -->
+	<div class="page-banner ovbl-dark" style="background-image:url(assets/images/departments/slide3.JPG);">
+		<div class="container">
+			<div class="page-banner-entry">
+				<h1 class="text-white">Diocesan Departments</h1>
+			</div>
+		</div>
+	</div>
+
+	<!-- Content -->
+	<div class="page-content bg-white">
+		<div class="section-area section-sp2">
+			<div class="container">
+				<div class="dept-intro">
+					<p>The Catholic Diocese of Kigoma operates through ten specialized departments, each dedicated to serving the community through faith, education, health, justice, and pastoral care.</p>
+				</div>
+
+				<div class="dept-grid">
+
+					<a href="education.html" class="dept-card">
+						<img src="assets/images/departments/edu.jpg" alt="Education" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Education</h5>
+							<p>Improving access and participation of all eligible students by integrating Christian values, coordinating pre-primary, primary, secondary schools, vocational training, and colleges.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="pastoral.html" class="dept-card">
+						<img src="assets/images/departments/past.JPG" alt="Pastoral" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Pastoral</h5>
+							<p>Safeguarding the mission of the diocese, advocating pastoral solicitude and love in all diocesan activities and spiritual growth of the faithful.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="communication.html" class="dept-card">
+						<img src="assets/images/departments/comm.jpeg" alt="Communication" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Communication</h5>
+							<p>Emancipating mankind through information dissemination and sharing, overseeing Ibuhana bulletin, newspapers, and the diocesan website.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="healty.html" class="dept-card">
+						<img src="assets/images/departments/h1.jpg" alt="Health" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Health</h5>
+							<p>Coordinating all health activities: 1 hospital, 3 health centers, 5 dispensaries, and 1 nursing institute. Focused on health promotion, disease prevention and cure.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="cathechetical.html" class="dept-card">
+						<img src="assets/images/departments/cat1.jpg" alt="Catechetical" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Catechetical</h5>
+							<p>Providing direction, training, and encouragement while promoting the moral and material welfare of the Christian community.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="justicePeace.html" class="dept-card">
+						<img src="assets/images/departments/peace1.JPG" alt="Justice and Peace" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Justice & Peace</h5>
+							<p>Combating injustice through awareness, lobbying, and advocacy. Promoting peace, justice, and reconciliation within and beyond diocesan borders.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="lay.html" class="dept-card">
+						<img src="assets/images/departments/layap.JPG" alt="Lay Apostolate" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Lay Apostolate</h5>
+							<p>Promoting the role of the laity in seeking the Kingdom of God through spiritual and temporal engagement. Coordinates WAWATA, VIWAWA, TYCS, and Holy Childhood.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="caritas.html" class="dept-card">
+						<img src="assets/images/departments/caritas.JPG" alt="Caritas" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Caritas</h5>
+							<p>Providing humanitarian and social services to the most vulnerable through empowerment. Programs include Food Security, HIV/AIDS, Water, and Women & Gender.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="vocation.html" class="dept-card">
+						<img src="assets/images/departments/voc.JPG" alt="Vocation" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Vocation</h5>
+							<p>Promoting and developing vocations for the brotherhood of Christ. Coordinating Watawa, Mapadre, and Waseminari programs for future priests and religious.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+					<a href="liturgy.html" class="dept-card">
+						<img src="assets/images/departments/liturg.JPG" alt="Liturgy" class="dept-card-img">
+						<div class="dept-card-body">
+							<h5>Liturgy</h5>
+							<p>A pastoral department responsible for coordinating all liturgical celebrations within the Diocese, serving as a link with the National Liturgical Secretariat and the Vatican.</p>
+							<span class="dept-card-link">Learn More <i class="fa fa-arrow-right"></i></span>
+						</div>
+					</a>
+
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Content END -->
+
+	<!-- Footer -->
+	<div id="footer-include"></div>
+
+<!-- External JavaScripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/include.js"></script>
+<script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+<script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="assets/vendors/bootstrap-touchspin/jquery.bootstrap-touchspin.js"></script>
+<script src="assets/vendors/magnific-popup/magnific-popup.js"></script>
+<script src="assets/vendors/counter/waypoints-min.js"></script>
+<script src="assets/vendors/counter/counterup.min.js"></script>
+<script src="assets/vendors/imagesloaded/imagesloaded.js"></script>
+<script src="assets/vendors/masonry/masonry.js"></script>
+<script src="assets/vendors/masonry/filter.js"></script>
+<script src="assets/vendors/owl-carousel/owl.carousel.js"></script>
+<script src="assets/js/functions.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src='assets/vendors/switcher/switcher.js'></script>
+<script src="assets/vendors/revolution/js/jquery.themepunch.tools.min.js"></script>
+<script src="assets/vendors/revolution/js/jquery.themepunch.revolution.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.actions.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.carousel.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.kenburn.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.layeranimation.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.migration.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.navigation.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.parallax.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.slideanims.min.js"></script>
+<script src="assets/vendors/revolution/js/extensions/revolution.extension.video.min.js"></script>
+<script src="assets/js/dekania.js"></script>
+</body>
+
+</html>

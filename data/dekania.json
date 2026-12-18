@@ -1,0 +1,367 @@
+{
+  "ST JOSEPHINE BAKHITA,KIGOMA": {
+    "dean": "Fr. Albert Lutumula",
+    "parishes": [
+      {
+        "parish": "Bikira Maria Mshindaji,KIGOMA (Cathedral)",
+        "priests": "1.Fr. Albert Lutumula (PP) || 2.Fr. Edbert Kishumbu",
+        "contacts": "+255 763 760 010",
+        "location": "https://maps.google.com/?q=Kigoma",
+        "details": "parish/kigoma.html",
+        "outstations": ["Kigoma","Bangwe","Gungu","Mlole","Kibirizi"]
+      },
+      {
+        "parish": "ST. VINCENT DE PAUL, KATUBUKA",
+        "priests": "1.Fr. Steby Baby VC (PP) || 2.Fr. Joseph Machaeea VC, || 3.Fr. Joseph Gitau VC ",
+        "contacts": "+255 768 131 119",
+        "location": "https://maps.google.com/?q=Katubuka",
+        "details": "parish/katubuka.html",
+        "outstations": ["Katubuka","Masanga","Ujiji","Mt.Rita","Nazareth","Burega","Mkese."]
+      },
+      {
+        "parish": "ST. MARIA GORETTI, BURONGE",
+        "priests": ["1.Fr. Evarist Guzuye (PP) || 2 Fr. Adelbert Misigaro"],
+        "contacts": "+255 763 049 788",
+        "location": "https://maps.google.com/?q=Buronge",
+        "details": "error-404.html",
+        "outstations": ["Buronge","Mwandiga","Kagongo","Mgaraganza","Kalalangabo","Mtanga"]
+      },
+      {
+        "parish": "KRISTO MCHUNGAJI MWEMA, BUHANDA",
+        "priests": "1.Fr. Achiles Charukula (PP) ||  2 Fr. Emmanuel Kasogota",
+        "contacts": "+255 746 225 149",
+        "location": "https://maps.google.com/?q=Buhanda",
+        "details": "parish/mwakizega.html",
+        "outstations": ["Buhanda","Businde","Kabingo","Kigamboni"]
+      },
+      {
+        "parish": "St. Joseph the Worker, KIGANZA",
+        "priests": "1.Fr. Medard Mugara",
+        "contacts": "+255 753 896 800",
+        "location": "https://maps.google.com/?q=Kiganza",
+        "details": "error-404.html",
+        "outstations": ["Kiganza","Bitale","Mahembe","Nkungwe","Bugango","Nyamhoza","Mkongoro","Kizenga","Chankele","Mahanga","Kwitanga"]
+      },
+      {
+        "parish": "St. Remigius, KAGUNGA",
+        "priests": "1.Fr.Sabas Banshirahe (pp) ||  2.Fr.Johnbosco Magambo",
+        "contacts": "+255 697 160 515",
+        "location": "https://maps.google.com/?q=Kagunga",
+        "details": "error-404.html",
+        "outstations": ["Kagunga","Bugamba","Zashe","Kiziba"]
+      },
+       {
+        "parish": "St. Dominic, MWAKIZEGA",
+        "priests": "1.Fr.John Dabari, || 2.Fr. Dismas Mfatiye",
+        "contacts": "+255 765 930 004",
+        "location": "https://maps.google.com/?q=Mwakizega",
+        "details": "error-404.html",
+        "outstations": ["Mwakizega","Sambala","Ilagala","Nyamori","Kaseke Ziwani","Kaseke Juu","Katete A","Katete B","Bulombora", "Rusunu","Mtanga","Mazimavyagwa"]
+      },
+       {
+        "parish": "St.Peter the Apostle, SUNUKA",
+        "priests": "1.Fr.Simon Liberio (PP) || 2 Fr. Emily Banduruko",
+        "contacts": "+255 752 875 543",
+        "location": "https://maps.google.com/?q=Sunuka",
+        "details": "error-404.html",
+        "outstations": ["Sunuka","Kahwibili","Kangwena","Sigunga","Mkuyu","Labusende","Mwasha","Zingatia","Lubengela","Kirando","Msimba","Kalabo","Anzalani","Subankala","Mpambwe","Kiziba","Mahanga","Tulashashe","Kanywankili"]
+      }
+    ]
+  },
+
+  "Kibondo": {
+    "dean": "Fr. Deus Rubamba",
+    "parishes": [
+      {
+        "parish": "Bikira Maria Mama wa Mungu,KIBONDO",
+        "priests": "1.Fr. Deusdedit Rubamba (PP) || 2 Fr. Anacletus Ngenza, || 3.Fr. Peter Kabage",
+        "contacts": "+255 756 853 044",
+        "location": "https://maps.google.com/?q=Kibondo",
+        "details": "error-404.html",
+        "outstations": ["Kibondo","Kabwigwa","Biturana","Minyinya","Bitare","Nabuhima","Kumuhama"]
+      },
+       {
+        "parish": "Mt. Yosefu, MABAMBA",
+        "priests": "1.Fr. Gabriel Mayoya (PP) || 2 Fr. Doto Paul Gobanya",
+        "contacts": "+255 623 528 996",
+        "location": "https://maps.google.com/?q=Mabamba",
+        "details": " Error-404.html",
+        "outstations": ["Mabamba","Nyange","Kigogo","Mkarazi","Nyabitaka","Kizazi","Nyakasanda"]
+      },
+       {
+        "parish": "OUR LADY QEEN OF ANGELS,KIFURA",
+        "priests": "1.Fr. Joseph Hulilo (PP) || 2 Fr. Eliazar Mamilo",
+        "contacts": "+255 763 068 101",
+        "location": "https://maps.google.com/?q=Kifura",
+        "details": "error-404.html",
+        "outstations":["Kibingo","Mpemvyi","Kigaga","Kumkuyu","Nyaruyoba"]
+      },
+       {
+        "parish": "St. John XXII, KUMWERULO",
+        "priests": "1.Fr. Dionese Myigezo (PP) || 2 Fr. Erick Ntahondi",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kumwerulo",
+        "details": "error-404.html",
+        "outstations": ["Kumweruro","Nengo","Nyavyumbu","Kumbanga","Kilemba","Twabagondozi","Lubhindi"]
+      },
+        {
+        "parish": "St. Gaspar, KUMSENGA",
+        "priests": "1.Fr. Lucas Mashanya (PP)",
+        "contacts": "SLP 71 KIGOMA",
+        "location": "https://maps.google.com/?q=Kumsenga",
+        "details": "error-404.html",
+        "outstations": ["Kumsenga","Kibuye","Nyarugunga","Kigina","Lukaya","Mikonko","Kagezi"]
+        },
+         {
+        "parish": "ST. John The Evangelist, MUGUNZU",
+        "priests": "1.Fr.Pius Siyonkiri (PP) ",
+        "contacts": "+255 757 867 791",
+        "location": "https://maps.google.com/?q=Mugunzu",
+        "details": "error-404.html",
+        "outstations": ["Mugunzu","Katanga","Kanyamanza","Bunyambo","Samvura","Nyangwe"]
+        },
+         {
+        "parish": " MT. MARTHA, RUBANGA",
+        "priests": "1.Fr. Xavery Binyoga (PP)",
+        "contacts": "+255 753 623 840",
+        "location": "https://maps.google.com/?q=Rubunga",
+        "details": "error-404.html",
+        "outstations": ["Rubanga","Rugunga","Kibingo","Itaba","Mpevyi"]
+        },
+   {
+        "parish": " MT.THOMAS MTUME, NYARUYOBA",
+        "priests": "Fr. James Kabavako (PP)",
+        "contacts": "SLP 71 KIGOMA",
+        "location": "https://maps.google.com/?q=Nyaruyoba",
+        "details": "error-404.html",
+        "outstations": ["Nyaruyoba","Kigaga","Kumukuyu","Nyakilenda","Mukabuye"]
+        }
+    ]
+  },
+
+  "Muhinda": {
+    "dean": "Fr. Felix Luboya",
+    "parishes": [
+      {
+        "parish": "KALINZI",
+        "priests": "1.Fr. Felix Luboya (PP) || 2. Fr Audax Byabato",
+        "contacts": "+255 614 208 653",
+        "location": "https://maps.google.com/?q=Kalinzi",
+        "details": "error-404.html",
+        "outstations": ["Kalinzi","Lubanga","Matyazo","Mkabogo","Mlole","Rusaba"]
+      },
+      {
+        "parish": "MARIA MTAKATIFU MLANGO WA MBINGU, MUHINDA",
+        "priests": "1.Fr. Themistocles Mtaghaiwa(PP) || 2 Fr. Frank Gilagiza",
+        "contacts": "+255 766 374 514",
+        "location": "https://maps.google.com/?q=Kalinzi",
+        "details": "error-404.html",
+        "outstations": ["Muhinda","Nyaruboza","Mubanga","Kaguruka","Mwayaya"]
+      },
+      {
+        "parish": "ST. MICHAEL THE ARCHANGEL, MUSAGARA",
+        "priests": "Fr. Ezekiel Mugara (PP) || 2 Fr. Tryphone Ndibalema",
+        "contacts": "SLP 71 KIGOMA",
+        "location": "https://maps.google.com/?q=Kalinzi",
+        "details": "error-404.html",
+        "outstations": ["Musagara","Munanila","Nyakimue","Kisolo","Bigera","Kishengezi","Kibwigwa","Kitambuka"]
+      },
+      {
+        "parish": "KASUMO",
+        "priests": "Fr. Filbert Kimaro, C.S.Sp (PP) ||  Fr Francis Laswai C.S.Sp (St RUFINO & Rinaldo Sec School)",
+        "contacts": "SLP 71 KIGOMA",
+        "location": "https://maps.google.com/?q=Kasumo",
+        "details": "error-404.html",
+        "outstations": ["Kasumo","Mugera","Kajana","Shunga","Migongo","Muyama"," Kalege","Biharu","Mwanga","Buhoro"]
+      },
+      {
+        "parish": "ST. MATHIAS MULUMBA, JANDA",
+        "priests": "1.Fr. Kizito Mayoya (PP) || 2.Fr. Segres Timpa",
+        "contacts": "+255 752 025 142",
+        "location": "https://maps.google.com/?q=Janda",
+        "details": "error-404.html",
+        "outstations": ["Masaswe","Bukuba","Kitunda","Janda","Kirungu","Bigina","Nyamihanga","Kimara","Kinazi","Gwele","Kilulu"]
+      },
+       {
+        "parish": "MULERA",
+        "priests": "1.Fr. Ferdinand Barugize (PP) || 2 Fr. Benjamin Kalokaza",
+        "contacts": "+255 626 165 812",
+        "location": "https://maps.google.com/?q=Mulera",
+        "details": "error-404.html",
+        "outstations": ["Mulera","Lubanga","Matyazo","Mkabogo","Mlole","xxx"]
+      },
+       {
+        "parish": "MT.RAFAEL MALAIKA MKUU, NYARUBANDA",
+        "priests": "Fr. Fidelis Bwoya   (PP) ||  Fr.Cleophas Nyaruchali",
+        "contacts": "slp 71",
+        "location": "https://maps.google.com/?q=Nyarubanda",
+        "details": "error-404.html",
+        "outstations": ["Nyarubanda","Mukigo","Kigaragara"]
+      }
+    ]
+  },
+
+  "Uvinza": {
+    "dean": "Fr. Josaphat Misigaro",
+    "parishes": [
+      {
+        "parish": "Mt. FRANCIS XAVERY, UVINZA",
+        "priests": "Fr. Thomas Philip. VC (PP) ||  2.Fr. Lidin Puthenpurayil VC",
+        "contacts": "P.O. Box 17 Kigoma",
+        "location": "https://maps.google.com/?q=Uvinza",
+        "details": "error-404.html",
+        "outstations": ["Uvinza","Basanza","Kibaoni","Asante Nyerere","Kwiliba","Sogeeni","Msebei","Lugufu","Kazaroho","Chakulu","Ilunde","Tandala","Shekeshe","Kanyankoko"]
+      },
+      {
+        "parish": "ST.MUKASA, NGURUKA",
+        "priests": "1.Fr. Josephat Misigaro (PP) || 2 Fr. ",
+        "contacts": "+255 797 310 262",
+        "location": "https://maps.google.com/?q=Nguruka",
+        "details": "parish/uvinza.html",
+        "outstations": ["Nguruka","Mtego wa Noti","Mganza","Mlyabibi","Mpeta","Malagarasi Station","Kaguruka","Itebula","Songati","Kalemela","Mambwe","Katumba","Ilalangulu","Ruganjo Mlimani","Shela","Njugu","Miti Mitano","Kasisi","Zegi","Humule","Bulilang’ombe","Mbohola","Ibologelo"]
+      },
+      {
+        "parish": "St. Clare, KIDAHWE",
+        "priests": "1.Fr.Simon Madata (PP) || 2 Fr. Kelamiye",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kidahwe",
+        "details": "parish/uvinza.html",
+        "outstations": ["Kidahwe","Kalenge","Kamara","Kandaga","Kasuku","Mlela","Msimba","Simbo","Machazo"]
+      },
+      {
+        "parish": "ST. John Paul II, USINGE (Teule)",
+        "priests": "1.Fr. Raphael Bugege (acting.PP)",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Usinge",
+        "details": "error-404.html",
+        "outstations": ["Usinge","Chagu","MitiMitano","Ugansa","Maboha","Shela","Luganjo Mtoni","Iborogelo Mlimani","Reli Mpya","Ntitimo","Kanonge"]
+      },
+       {
+        "parish": "St. Antony of Padua, KAZURAMIMBA",
+        "priests": "1.Fr. Emmanuel Maharage (PP)",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kazuramimba",
+        "details": "error-404.html",
+        "outstations": ["Kazuramimba","Burangamira","Nyanganga","Kidea","Mwamila","Zeze","Jumuiya Kubwa: Kanswa, Igamba,Mazungwe,Tubila,Rugufu Relini,Kasablanka"]
+      }
+ 
+    ]
+  },
+  
+  "Kasulu": {
+    "dean": "Fr. Jean-Baptiste Todjro,M.Afr",
+    "parishes": [
+     {
+        "parish": "St. Francis Xavery, KASULU",
+        "priests": "1.Fr.Gaudius Toyi,|| 2.Fr. Julian Lubandanya, || 3.Fr. Ladislaus Milagilo",
+        "contacts": "P.O. Box 71 Kigoma",
+        "location": "https://maps.google.com/?q=Kasulu",
+        "details": "error-404.html",
+        "outstations": ["Kasulu","Kimobwa","Nyansha","Nyumbigwa","Kasyenene","Rungwepya","Nyankala","Kaguruka"]
+      },
+       {
+        "parish": "St.Augustino,KASANGEZI",
+        "priests": "1.Fr. Gratiano Madugu (PP) || 2 Fr. Jean Marie Nyonkuru",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kasangezi",
+        "details": "error-404.html",
+        "outstations": ["Kasangezi","Muzye","Mutala","Nkundutsi","Marumba","Bugaga","Imanga","Kigembe","Rusesa","Kwaga"]
+       },
+       {
+        "parish": "St. Luke,MAKERE",
+        "priests": "1.Fr. Emmanuel Ngali(PP) || 2. Fr. Castory Kitwe",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Makere",
+        "details": "error-404.html",
+        "outstations": ["Kitagata","Makere","Mugombe","Mvugwe","Mvinza","Mwali","Nyachenda","Nyakitonto","Nyamidaho","Kagerankanda","Mkuyuni","Chashinze (jumuiya kubwa)"]
+      },
+       {
+        "parish": "ST.Peter, MURUBONA",
+        "priests": "1.Fr. Yohane Hebeye(pp)|| 2.Fr. Gaspar Balikumtwe || 3. Fr. Celestine Mahurege",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Murubona",
+        "details": "error-404.html",
+        "outstations": ["Murubona","Titye","Nyansha","Nyenge","Ruhita","Lalambe","Kurugongo","Migunga","Malalo","Kazage"]
+      },
+       {
+        "parish": "ST. Mark the Evangelist, KABANGA",
+        "priests": "1.Fr. Jean-Baptiste Todjro,M.Afr(PP) || 2.Fr. Ezekeiel Yah, M.Afr || 3. Fr.Theodore Ouedraogo M.Afr",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kabanga",
+        "details": "error-404.html",
+        "outstations": ["Kabanga","Kanazi","Kidyama","Kigondo","Kitema","Msambara","Muganza","Nyamnyusi"]
+      },
+       {
+        "parish": "St.Maximilian Maria Kolbe, MWILAMVYA",
+        "priests": "1.Fr. Flavian Lutakangwa (PP) || 2. Fr. Sixbert Kabwaganya || 3. Fr. John Mbivilila",
+        "contacts": "P.O. Box 42",
+        "location": "https://maps.google.com/?q=Mwilamvya",
+        "details": "error-404.html",
+        "outstations": ["Mwilamvya","Ruhita","Nyenge","Migunga","Kurugongo","Kabhulanzwili","Chekenya","Mkondo","Nyabhageni","Muhanga","Mubondo(Jumuiya)"]
+      },
+        {
+        "parish": "St. Thereza of Calcuta, HERU USHINGO",
+        "priests": "1.Fr. Aristacus Barazeduka(pp) || 2. Fr. Arnold Ntulama ",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=herushingo",
+        "details": "error-404.html",
+        "outstations": ["Heru Ushingo","Nyarugusu","Katundu","Kilelema","Kigadye","Kitanga","Jumuiya Kubwa: Gweza,Majengo,Kinyangumbe,Kugatare,: Kibondo,Bushaka,Membe,KilimoKwanza,Kumuhasha"]
+      },
+        {
+        "parish": "Kristo Mchungaji Mwema, HERUJUU",
+        "priests": "1.Fr. Jean Baptist,M.Afr(PP) ||  2.Fr. Ezekeiel Yaa, M.Afr",
+        "contacts": "P.O. Box 237",
+        "location": "https://maps.google.com/?q=Kabanga",
+        "details": "error-404.html",
+        "outstations": ["Heru Juu","Munyegera","","Kisito","Mhunga","Nyandura"]
+      },
+      {
+          "parish": "Bikira Maria wa Rozari Takatifu, KALELA (Teule)",
+        "priests": "1.Fr. Filbert Chulla (pp) || 2 Fr. Eusebius Ntibinona",
+        "contacts": "+255 626 165 812",
+        "location": "https://maps.google.com/?q=Kalela",
+        "details": "error-404.html",
+        "outstations": ["Kalela","Kishanga","Mayange","Pamila","Kigogwe","Samwa","Nyamiyaga"]
+      }
+      
+    ]
+  },
+  "Kakonko": {
+    "dean": "Fr. Bernad Vyokuta",
+    "parishes": [
+     {
+        "parish": "  Mt. Theresia wa Mtoto Yesu,KAKONKO",
+        "priests": "1.Fr. Amedeus Ndeng’aso,ALCP/OSS (PP) ||   2. Fr.Francis M. Lusinga, ALCP/OSS",
+        "contacts": "P.O. Box 71 Kigoma",
+        "location": "https://maps.google.com/?q=Kakonko",
+        "details": "error-404.html",
+        "outstations": ["Kakonko","Malenga","Kiga","Kasuga","Nyakayenzi","Kinonko","Njoomlole","Cheraburo","Kabingo","Kiyobera","Itumbiko","Mganza","Kanyonza"]
+      },
+       {
+        "parish": "ST.Teresa of Avila,NYARONGA",
+        "priests": "1.Fr.Josephat Wasira",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Nyaronga",
+        "details": "error-404.html",
+        "outstations": ["Nyanzige","Churazo","Rumashi","Nyabibuye","Nyamtukuza","Nyamwilonge (Community)","Lutenga (Community)","Kavungwe (community)"]
+      },
+       {
+        "parish": "St. Pancras,KASANDA",
+        "priests": "1.Fr.Bernard Vyokuta (PP) || 2.Fr. Alsen Cosmas",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Kasanda",
+        "details": "error-404.html",
+        "outstations": ["Kasanda","Kazilamihunda","Gwanumpu","Bukirilo","Kichacha","Chilambo","Kibogora (community)"]
+      },
+       {
+        "parish": "Mt. Theresia wa Mtoto Yesu, MUHANGE",
+        "priests": "Fr. Thomas Muti",
+        "contacts": "P.O. Box 71",
+        "location": "https://maps.google.com/?q=Muhange",
+        "details": "error-404.html",
+        "outstations": ["Muhange","Kabare","Gwalama","Luhuru","Nyakiyobe","Kumulama","Nyakavyiru","Bwera"]
+      }
+       
+    ]
+  }
+}
